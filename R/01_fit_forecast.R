@@ -121,7 +121,7 @@ for (iv in tcfg$intervals) {
 
 # ── Combine and write to S3 ───────────────────────────────────────────────────
 combined <- bind_rows(all_forecasts)
-forecast_file <- paste0("tree-", Sys.Date(), "-", tcfg$model_id, ".csv.gz")
+forecast_file <- paste0("tree-", Sys.Date(), "-randfor.csv")
 
 write_csv(combined, forecast_file)
 

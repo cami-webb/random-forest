@@ -20,7 +20,7 @@ Sys.setenv(
   AWS_DEFAULT_REGION    = ""
 )
 
-local_file <- "/projectnb/dietzelab/cwebb16/FRP/Urban/Tree/data/processed/tree_covariates.csv"
+local_file <- "/projectnb/dietzelab/cwebb16/FRP/Urban/Tree/data/processed/tree_covariates.csv"  # = model_frame_06_21.csv renamed
 s3_key     <- cfg$targets$tree$covariate_s3_key
 bucket     <- cfg$s3$read_bucket
 base_url   <- gsub("https://", "", cfg$s3$endpoint)
