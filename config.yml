@@ -15,23 +15,22 @@ targets:
     model_id: randomForest_tree
     covariate_s3_key: 'challenges/project_id=bu4cast/metadata/tree_covariates.csv'
     covariates:
+      - species_grp
       - shade_buildings
+      - shade_all
       - eji
       - impervious_frac
+      - industrial_frac_500m
       - dist_road_m
       - poverty_rate
       - pop_density
       - lswi
       - tmax
+      - tmin
       - prcp
+      - srad
       - vp
     intervals:
-      - name: A-B
-        start_year: 2006
-        end_year:   2014
-      - name: B-C
-        start_year: 2014
-        end_year:   2021
       - name: A-C
         start_year: 2006
         end_year:   2021
